@@ -1,0 +1,30 @@
+# feat by lopestom
+# Fstab
+ro.postinstall.fstab.prefix=/system
+# USB MTP
+ro.sys.usb.storage.type=mtp
+# identity
+Build.BRAND=MTK
+ro.soc.manufacturer=Mediatek
+
+# Gatekeeper
+ro.hardware.gatekeeper=trustkernel
+
+# TEE
+ro.vendor.mtk_trustkernel_tee_support=1
+ro.hardware.kmsetkey=trustkernel
+ro.vendor.customer_logpath=/data
+# snapshot
+ro.virtual_ab.userspace.snapshots.enabled=true
+init.userspace_reboot.is_supported=true
+# Default properties
+ro.hardware=mt6789
+ro.boot.hardware=mt6789
+# Recovery specific properties
+ro.secure=0
+ro.adb.secure=0
+ro.debuggable=1
+persist.sys.usb.config=mtp,adb
+persist.service.adb.enable=1
+persist.service.debuggable=1
+keymaster_ver=4.1
